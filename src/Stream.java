@@ -27,7 +27,7 @@ class Emp {
     }
 }
 
-class Main {
+class Streams {
     public static void main(String[] args) {
 
         // Task 1
