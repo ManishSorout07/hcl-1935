@@ -1,17 +1,13 @@
-package com.springbootfundamentals.project1;
-
+package com.springbootfundamentals.project1.controller;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-public class Start {
+public class HomeController {
 
     @RequestMapping("/")
-    public String great(){
-        return "Jai baba Ki, baba bhali rakhiye ";
+    public String greet(){
+        return "Hello World!";
     }
-
-
 }
-
